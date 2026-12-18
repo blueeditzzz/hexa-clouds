@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "server-racks",
+    "file": "/images/photos/server-racks.jpg",
+    "title": "Racks Amravati Data Center.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+    "width": 1600,
+    "height": 1068,
+    "author": "PiDatacenters",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "bytes": 897476
+  },
+  {
+    "slug": "server-hardware",
+    "file": "/images/photos/server-hardware.jpg",
+    "title": "Wikimedia Foundation Servers-8055 08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_08.jpg",
+    "width": 1600,
+    "height": 1066,
+    "author": "Victorgrigas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "bytes": 671188
+  },
+  {
+    "slug": "network-aisle",
+    "file": "/images/photos/network-aisle.jpg",
+    "title": "Network Aisle Front.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Network_Aisle_Front.jpg",
+    "width": 1600,
+    "height": 1200,
+    "author": "Robert.Harker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "bytes": 596619
+  },
+  {
+    "slug": "fiber-optics",
+    "file": "/images/photos/fiber-optics.jpg",
+    "title": "Easton Utilities Fiber Optic Cable Work Demonstration (20230920-USDA-RD-CDP-0012).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Easton_Utilities_Fiber_Optic_Cable_Work_Demonstration_(20230920-USDA-RD-CDP-0012).jpg",
+    "width": 1600,
+    "height": 1067,
+    "author": "USDAgov",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "bytes": 529301
+  },
+  {
+    "slug": "cpu-macro",
+    "file": "/images/photos/cpu-macro.jpg",
+    "title": "Intel Underside (44256686).jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Intel_Underside_(44256686).jpeg",
+    "width": 1600,
+    "height": 1280,
+    "author": "Justin Mathews",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "bytes": 502168
+  },
+  {
+    "slug": "gaming-setup",
+    "file": "/images/photos/gaming-setup.jpg",
+    "title": "Gaming PC-Setup - Astaroth- The Completed System.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+    "width": 1600,
+    "height": 1067,
+    "author": "Brian Wong",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "bytes": 1223284
+  },
+  {
+    "slug": "gaming-rigs",
+    "file": "/images/photos/gaming-rigs.jpg",
+    "title": "Gaming computers (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaming_computers_(1).jpg",
+    "width": 1600,
+    "height": 1067,
+    "author": "Notdjey",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "bytes": 530877
+  },
+  {
+    "slug": "gaming-keyboard",
+    "file": "/images/photos/gaming-keyboard.jpg",
+    "title": "Backlit keyboard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+    "width": 1600,
+    "height": 900,
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "bytes": 287102
+  },
+  {
+    "slug": "gaming-convention",
+    "file": "/images/photos/gaming-convention.jpg",
+    "title": "Geneva Gaming Convention 2016 - setup 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Geneva_Gaming_Convention_2016_-_setup_01.jpg",
+    "width": 1600,
+    "height": 1200,
+    "author": "GastelEtzwane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "bytes": 490237
+  }
+]

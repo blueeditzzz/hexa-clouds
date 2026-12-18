@@ -1,0 +1,266 @@
+{
+  "id": "default",
+  "brandName": "HexaClouds",
+  "brandTagline": "Next-Gen Game & Cloud Hosting",
+  "logoUrl": "/images/hexaclouds-logo.png",
+  "faviconUrl": "/icon.png",
+  "accentTheme": "electric-cyan",
+  "supportEmail": "support@hexaclouds.fun",
+  "appUrl": "https://www.hexaclouds.fun",
+  "panelUrl": "https://panel.hexaclouds.fun",
+  "discordUrl": "https://discord.gg/YfKjgFhqHE",
+  "twitterUrl": "",
+  "githubUrl": "",
+  "youtubeUrl": "",
+  "navLoginLabel": "Login",
+  "navCtaLabel": "Get Started",
+  "companyLegalName": "HexaClouds Cloud Technologies Pvt. Ltd.",
+  "companyAddress": "Delhi, India",
+  "gstinNumber": "",
+  "footerText": "Engineered for low-latency gaming, persistent bots, and scalable cloud workloads.",
+  "footerCopyright": "HexaClouds Cloud Technologies Pvt. Ltd. All rights reserved.",
+  "currencySymbol": "₹",
+  "currencyCode": "INR",
+  "contactResponseSla": "< 15 Minutes Average Response",
+  "contactHours": "24/7 Infrastructure NOC • Billing: 9 AM – 9 PM IST",
+  "announcementActive": false,
+  "announcementText": "Launch Offer: Get 20% OFF your first server with promo code HEXA20!",
+  "announcementLink": "/plans",
+  "announcementLinkText": "Explore Plans",
+  "announcementType": "promo",
+  "maintenanceMode": false,
+  "maintenanceMessage": "Scheduled infrastructure maintenance is underway. Existing game servers remain online.",
+  "welcomeIntroTitle": "HexaClouds",
+  "welcomeIntroTagline": "Next-Gen Game & Cloud Hosting",
+  "heroBadgeText": "All Nodes Operational • 99.98% Network Uptime",
+  "heroTitle": "HEXACLOUDS",
+  "heroHeadline": "Deploy High-Clock Game & Cloud Servers in Seconds.",
+  "heroSubheadline": "Powered by AMD Ryzen 9 7950X, Gen4 NVMe RAID-10, and 1.2 Tbps Anycast DDoS Protection across India & Global Edge.",
+  "heroPrimaryCtaText": "Explore Plans",
+  "heroPrimaryCtaLink": "/plans",
+  "heroSecondaryCtaText": "Client Dashboard",
+  "heroSecondaryCtaLink": "/dashboard",
+  "pricingHeadline": "Official HexaClouds Hosting Catalog",
+  "pricingSubheadline": "Minecraft, VPS, Bot & App Hosting, Development Services, and Add-ons built for speed and reliability.",
+  "featuresHeadline": "Built for Zero-Lag Workloads",
+  "featuresSubheadline": "Enterprise bare-metal compute tuned specifically for high-tickrate gaming, persistent bots, and production cloud services.",
+  "locationsHeadline": "Global Low-Latency Edge",
+  "locationsSubheadline": "Deploy closer to your players and users across tier-3+ data centers with redundant Tier-1 transit.",
+  "testimonialsHeadline": "Trusted by Server Owners & Developers",
+  "testimonialsSubheadline": "Powering thousands of active communities, SMP networks, and automated Discord ecosystems.",
+  "faqsHeadline": "Frequently Asked Questions",
+  "faqsSubheadline": "Everything you need to know about provisioning, billing, DDoS mitigation, and server upgrades.",
+  "ctaBannerHeadline": "Ready to Launch Your Next Cluster?",
+  "ctaBannerSubheadline": "Spin up your server in seconds with instant Razorpay activation or claim free invite rewards on Discord.",
+  "ctaBannerButtonText": "Explore Plans",
+  "ctaBannerButtonLink": "/plans",
+  "aboutTitle": "About HexaClouds",
+  "aboutTagline": "Powering Your Potential",
+  "aboutIntro": "HexaClouds is a next-generation hosting provider focused on performance, reliability, and scalability for gamers, bot developers, and growing communities.",
+  "aboutPillars": [
+    {
+      "id": "pillar-compute",
+      "title": "High-Performance Computing",
+      "description": "Powered by high-clock AMD Ryzen™ processors and enterprise compute nodes built for sustained single-thread and multi-core workloads.",
+      "icon": "Cpu"
+    },
+    {
+      "id": "pillar-storage",
+      "title": "Advanced Storage Technology",
+      "description": "High-speed NVMe SSD storage arrays deliver rapid world loading, low-latency database I/O, and snappy backup snapshots.",
+      "icon": "HardDrive"
+    },
+    {
+      "id": "pillar-networking",
+      "title": "Optimized Networking",
+      "description": "Low-latency India and global routing backed by Cloudflare Magic Transit and multi-layer DDoS protection.",
+      "icon": "Globe"
+    },
+    {
+      "id": "pillar-reliability",
+      "title": "Reliability & Stability",
+      "description": "Engineered around a 99.9% uptime target with proactive node monitoring, clean isolation, and automated health checks.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": "pillar-gaming",
+      "title": "Engineered for Gaming",
+      "description": "Purpose-built from the ground up for everything from private friend SMPs to massive, expanding multiplayer communities.",
+      "icon": "Gamepad2"
+    },
+    {
+      "id": "pillar-support",
+      "title": "Customer Support",
+      "description": "Fast, human ticket support via portal and Discord to assist with setup, optimization, billing, and troubleshooting.",
+      "icon": "Headphones"
+    }
+  ],
+  "termsTitle": "Terms & Conditions",
+  "termsItems": [
+    "Paid server purchases are eligible for a refund within 24 hours if requested.",
+    "Any issues with paid servers are HexaClouds' responsibility and will be resolved.",
+    "Free servers are provided without guarantees; if an issue occurs, it may resolve automatically.",
+    "If a free server issue persists, please create a support ticket."
+  ],
+  "scamPolicyTitle": "Payment & Scam Policy",
+  "scamPolicySubtitle": "Important Security Notice — Always Verify Official Payment Channels",
+  "scamPolicyItems": [
+    "Always purchase servers through official HexaClouds tickets or the official website checkout.",
+    "HexaClouds is not responsible for scams or losses from unofficial DMs offering servers.",
+    "Never pay a staff member through a personal QR code—only use officially provided payment methods.",
+    "HexaClouds will not be responsible for losses resulting from paying an unofficial QR code."
+  ],
+  "statsBar": [
+    {
+      "label": "Network SLA",
+      "value": "99.9%",
+      "sublabel": "Uptime Target",
+      "icon": "Activity"
+    },
+    {
+      "label": "Compute",
+      "value": "Ryzen 9",
+      "sublabel": "9950X & Intel Xeon Platinum",
+      "icon": "Cpu"
+    },
+    {
+      "label": "Protection",
+      "value": "DDoS Shield",
+      "sublabel": "Cloudflare Magic Transit",
+      "icon": "ShieldCheck"
+    },
+    {
+      "label": "Provisioning",
+      "value": "Instant",
+      "sublabel": "Automated Pterodactyl",
+      "icon": "Zap"
+    }
+  ],
+  "categoryConfigs": {
+    "MINECRAFT": {
+      "label": "Minecraft Hosting",
+      "shortLabel": "Minecraft",
+      "badge": "Budget · Performance · Rewards",
+      "description": "Budget Intel Xeon Platinum plans, high-clock Performance series, and Free Invite Reward tiers.",
+      "icon": "Gamepad2",
+      "visible": true
+    },
+    "VPS": {
+      "label": "VPS Hosting",
+      "shortLabel": "VPS Hosting",
+      "badge": "Delhi, India · Root Access",
+      "description": "Cheap Intel Platinum VPS with Dedicated IPv4 and high-clock Delhi AMD Ryzen 9 9950X KVM instances.",
+      "icon": "Server",
+      "visible": true
+    },
+    "DISCORD_BOT": {
+      "label": "Bot & App Hosting",
+      "shortLabel": "Bot & Apps",
+      "badge": "Ryzen 9 · DDR5 · NVMe",
+      "description": "Always-online DDR5 NVMe containers engineered for Discord bots, APIs, and persistent scripts.",
+      "icon": "Bot",
+      "visible": true
+    },
+    "DEVELOPMENT": {
+      "label": "Development Plans",
+      "shortLabel": "Development",
+      "badge": "Discord & Minecraft",
+      "description": "Done-for-you Discord server architecture, custom Minecraft plugins, builds, optimization, and resource packs.",
+      "icon": "Code2",
+      "visible": true
+    },
+    "EXTRAS": {
+      "label": "Extras",
+      "shortLabel": "Extras",
+      "badge": "Add-Ons · Domains · Setup",
+      "description": "Additional ports, extra backup slots, 1-year domain registrations, and paid Minecraft setup packages.",
+      "icon": "Sparkles",
+      "visible": true
+    }
+  },
+  "features": [
+    {
+      "id": "feat-ptero",
+      "title": "Instant Pterodactyl Setup",
+      "description": "Automated provisioning allocates ports, configures your runtime, and boots your panel in seconds after checkout.",
+      "metric": "Instant",
+      "icon": "Zap"
+    },
+    {
+      "id": "feat-nvme",
+      "title": "NVMe Performance",
+      "description": "High-speed NVMe SSD storage and Ryzen / Xeon compute deliver smooth chunks, fast startups, and zero disk lag.",
+      "metric": "NVMe SSD",
+      "icon": "HardDrive"
+    },
+    {
+      "id": "feat-ddos",
+      "title": "DDoS Protection",
+      "description": "Cloudflare Magic Transit and multi-layer game filtering keep your server shielded from volumetric and L7 attacks.",
+      "metric": "Always On",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": "feat-uptime",
+      "title": "99.9% Uptime",
+      "description": "Reliable India & global node infrastructure monitored around the clock with 24/7 Discord and ticket support.",
+      "metric": "99.9% SLA",
+      "icon": "Activity"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "author": "Aarav Mehta",
+      "role": "Network Owner",
+      "serverName": "AstraSMP",
+      "quote": "Started on Budget Wood for testing and scaled right up to Performance II. Zero lag and instant support on Discord.",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "author": "Rohan Kulkarni",
+      "role": "Bot Developer",
+      "serverName": "Vortex Utilities",
+      "quote": "The ₹79/mo Standard DDR5 bot plan runs our sharded Discord bot 24/7 without a hiccup.",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "author": "Sana Verma",
+      "role": "Community Lead",
+      "serverName": "Kinetix Network",
+      "quote": "Delhi Ryzen VPS latency across India is unbeatable, and INR UPI checkout is effortless.",
+      "rating": 5
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Provisioning",
+      "question": "How fast is server deployment after payment?",
+      "answer": "Paid hosting servers are provisioned automatically in seconds as soon as Razorpay verifies your payment."
+    },
+    {
+      "id": "faq-2",
+      "category": "Free Hosting",
+      "question": "How do I claim Free Invite Reward plans?",
+      "answer": "Join our official Discord at discord.gg/YfKjgFhqHE, gather valid invites matching your desired tier (2–14 invites), and open a ticket for verification."
+    },
+    {
+      "id": "faq-3",
+      "category": "Refunds",
+      "question": "What is your refund policy for paid servers?",
+      "answer": "Paid server purchases are eligible for a refund within 24 hours if requested via an official support ticket."
+    }
+  ],
+  "termsContent": "1. Paid server purchases are eligible for a refund within 24 hours if requested.\n2. Any issues with paid servers are HexaClouds' responsibility and will be resolved.\n3. Free servers are provided without guarantees; if an issue occurs, it may resolve automatically.\n4. If a free server issue persists, please create a support ticket.",
+  "privacyContent": "# Privacy Policy — HexaClouds\n\n**Effective Date:** January 1, 2026\n\nHexaClouds respects your privacy and collects only the details required to provision hosting services, process official payments, and secure accounts.\n\n## 1. Information We Collect\n- Account details (name, email, phone) and security login logs.\n- Payment transaction references from Razorpay (card/UPI credentials are never stored on our servers).\n- Server resource metadata synchronized with Pterodactyl.\n\n## 2. Support & Requests\nOpen a support ticket at any time to request data updates or account closure.",
+  "refundContent": "# Refund Policy — HexaClouds\n\n## 24-Hour Refund Window\n1. Paid server purchases are eligible for a refund within **24 hours** if requested.\n2. Any issues with paid servers are HexaClouds' responsibility and will be resolved.\n3. Free servers are provided without guarantees; if an issue persists, please open a support ticket.\n\n## Official Purchases Only\nAlways pay via official HexaClouds checkout or official support tickets. Never send payments via unofficial DMs or personal QR codes.",
+  "gstPercent": 18,
+  "quarterlyDiscountPct": 10,
+  "yearlyDiscountPct": 20,
+  "gracePeriodDays": 3,
+  "terminationDays": 14,
+  "renewalInvoiceDaysBefore": 5
+}

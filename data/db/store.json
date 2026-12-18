@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "users": [],
+  "sessions": [],
+  "resets": [],
+  "emailTokens": [],
+  "planOverrides": {},
+  "deletedPlans": [],
+  "customPlans": [],
+  "settings": {},
+  "content": {
+    "heroTitleLines": "YOUR\nINFRASTRUCTURE.\nYOUR RULES.\nYOUR UNIVERSE.",
+    "heroSummary": "Deploy powerful game servers and cloud infrastructure with HEXACLOUDS. Powered by AMD Ryzen 9 7950X, Gen4 NVMe RAID-10, and 1.2 Tbps Anycast DDoS Protection across India & Global Edge.",
+    "heroPrimaryCta": "Explore Plans",
+    "heroSecondaryCta": "Client Dashboard",
+    "gameHostingEyebrow": "GAME HOSTING // MINECRAFT",
+    "gameHostingTitle": "Worlds that stay online when your whole squad joins.",
+    "gameHostingLede": "High-clock Ryzen and Xeon nodes, NVMe storage and inline DDoS filtering, built for Minecraft Java & Bedrock servers from small survival worlds to modpack communities.",
+    "vpsHostingEyebrow": "VPS // CLOUD COMPUTE",
+    "vpsHostingTitle": "Root access. Dedicated resources. No noisy neighbours.",
+    "vpsHostingLede": "Delhi Ryzen 9 and Xeon Platinum virtual servers with full root access, Gen4 NVMe storage and a dedicated IPv4 option, for bots, apps, game panels and production workloads.",
+    "faqsIntro": ""
+  },
+  "theme": {
+    "accent": "#63e6ff",
+    "accentBright": "#a9f4ff",
+    "accent2": "#9782ff",
+    "bg": "#040608",
+    "panel": "#0a1017",
+    "text": "#eaf3f8"
+  },
+  "faqs": null,
+  "announcements": [
+    {
+      "id": "ann-3a64f5185cea2202",
+      "title": "Welcome to the HexaClouds dashboard",
+      "body": "This panel is the new client area for HexaClouds. Ordering and deployments now start in the official Discord server. Live service provisioning is not connected to this panel yet.",
+      "date": "2026-12-18T02:34:22.635Z",
+      "pinned": true,
+      "published": true
+    }
+  ],
+  "images": [
+    {
+      "id": "photo-server-racks",
+      "url": "/images/photos/server-racks.jpg",
+      "name": "Racks Amravati Data Center.jpg",
+      "alt": "Racks Amravati Data Center",
+      "attribution": "PiDatacenters",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+      "bytes": 897476
+    },
+    {
+      "id": "photo-server-hardware",
+      "url": "/images/photos/server-hardware.jpg",
+      "name": "Wikimedia Foundation Servers-8055 08.jpg",
+      "alt": "Wikimedia Foundation Servers 8055 08",
+      "attribution": "Victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_08.jpg",
+      "bytes": 671188
+    },
+    {
+      "id": "photo-network-aisle",
+      "url": "/images/photos/network-aisle.jpg",
+      "name": "Network Aisle Front.jpg",
+      "alt": "Network Aisle Front",
+      "attribution": "Robert.Harker",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Network_Aisle_Front.jpg",
+      "bytes": 596619
+    },
+    {
+      "id": "photo-fiber-optics",
+      "url": "/images/photos/fiber-optics.jpg",
+      "name": "Easton Utilities Fiber Optic Cable Work Demonstration (20230920-USDA-RD-CDP-0012).jpg",
+      "alt": "Easton Utilities Fiber Optic Cable Work Demonstration (20230920 USDA RD CDP 0012)",
+      "attribution": "USDAgov",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Easton_Utilities_Fiber_Optic_Cable_Work_Demonstration_(20230920-USDA-RD-CDP-0012).jpg",
+      "bytes": 529301
+    },
+    {
+      "id": "photo-cpu-macro",
+      "url": "/images/photos/cpu-macro.jpg",
+      "name": "Intel Underside (44256686).jpeg",
+      "alt": "Intel Underside (44256686)",
+      "attribution": "Justin Mathews",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Intel_Underside_(44256686).jpeg",
+      "bytes": 502168
+    },
+    {
+      "id": "photo-gaming-setup",
+      "url": "/images/photos/gaming-setup.jpg",
+      "name": "Gaming PC-Setup - Astaroth- The Completed System.jpg",
+      "alt": "Gaming PC Setup   Astaroth  The Completed System",
+      "attribution": "Brian Wong",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg",
+      "bytes": 1223284
+    },
+    {
+      "id": "photo-gaming-rigs",
+      "url": "/images/photos/gaming-rigs.jpg",
+      "name": "Gaming computers (1).jpg",
+      "alt": "Gaming computers (1)",
+      "attribution": "Notdjey",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaming_computers_(1).jpg",
+      "bytes": 530877
+    },
+    {
+      "id": "photo-gaming-keyboard",
+      "url": "/images/photos/gaming-keyboard.jpg",
+      "name": "Backlit keyboard.jpg",
+      "alt": "Backlit keyboard",
+      "attribution": "Colin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+      "bytes": 287102
+    },
+    {
+      "id": "photo-gaming-convention",
+      "url": "/images/photos/gaming-convention.jpg",
+      "name": "Geneva Gaming Convention 2016 - setup 01.jpg",
+      "alt": "Geneva Gaming Convention 2016   setup 01",
+      "attribution": "GastelEtzwane",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Geneva_Gaming_Convention_2016_-_setup_01.jpg",
+      "bytes": 490237
+    }
+  ],
+  "tickets": [],
+  "messages": [],
+  "notifications": [],
+  "audit": [],
+  "sourceHistory": [],
+  "backups": []
+}
